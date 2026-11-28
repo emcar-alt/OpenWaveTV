@@ -1,8 +1,31 @@
+<p align="center"><img src="docs/images/banner.jpg" alt="OpenWave TV" width="100%"></p>
+
+<p align="center">
+  <a href="../../releases/latest"><b>Download the APK</b></a> ·
+  <a href="CHANGELOG.md">Changelog</a> ·
+  <a href="web/">Web version</a> ·
+  <a href="LICENSE">MIT license</a>
+</p>
+
 # OpenWave TV
 
 An independent, open-source IPTV player for Android TV and Google TV, with an optional web version
 you can host yourself. It ships with **no channels, playlists or subscriptions**: you add your own
 M3U or Xtream playlist, and you're responsible for having the right to watch what's in it.
+
+## Screenshots
+
+*All channels, titles and artwork shown here are made up for the screenshots. Nothing is included with the app.*
+
+| Live TV | Movies |
+|---|---|
+| <img src="docs/images/live-tv.jpg" alt="Live TV with categories on the left and channels on the right"> | <img src="docs/images/movies.jpg" alt="Movies with categories on the left and posters on the right"> |
+
+| Series | Seasons and episodes |
+|---|---|
+| <img src="docs/images/series.jpg" alt="Series browsing"> | <img src="docs/images/series-episodes.jpg" alt="A series with seasons, episodes and watch status"> |
+
+<p align="center"><img src="docs/images/home.jpg" alt="Home screen" width="80%"></p>
 
 ## Download
 
