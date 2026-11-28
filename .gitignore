@@ -1,0 +1,13 @@
+.gradle/
+build/
+app/build/
+local.properties
+work/
+dist/
+*.apk
+*.jks
+*.log
+.DS_Store
+boxscreen/build/
+web/openwave.env
+live-cache/

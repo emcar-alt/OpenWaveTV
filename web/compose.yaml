@@ -1,0 +1,27 @@
+name: openwave-web
+
+services:
+  openwave:
+    build: .
+    container_name: openwave_web
+    restart: unless-stopped
+    init: true
+    # Reachable only from the server itself; Caddy publishes it with HTTPS.
+    ports:
+      - "127.0.0.1:8098:8080"
+    environment:
+      TRUST_PROXY: "1"
+      HOME_COUNTRY: "${HOME_COUNTRY:-US}"
+      TZ: "${TZ:-UTC}"
+    volumes:
+      - openwave-data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop: [ALL]
+    security_opt: [no-new-privileges:true]
+    mem_limit: 768m
+    cpus: 2.0
+
+volumes:
+  openwave-data:

@@ -1,0 +1,2 @@
+-keep class org.openwave.tv.** { *; }
+-dontwarn org.slf4j.**

@@ -1,0 +1,4 @@
+<resources>
+    <item name="rail_icon" type="id" />
+    <item name="rail_selected" type="id" />
+</resources>

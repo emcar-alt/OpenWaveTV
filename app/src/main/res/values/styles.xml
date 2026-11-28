@@ -1,0 +1,19 @@
+<resources>
+    <style name="AppTheme" parent="android:style/Theme.Material.NoActionBar">
+        <item name="android:fontFamily">sans-serif</item>
+        <item name="android:colorAccent">#F5F5F7</item>
+        <item name="android:windowSplashScreenBackground">#1E2830</item>
+        <item name="android:windowBackground">#0C0C0E</item>
+        <item name="android:navigationBarColor">#0C0C0E</item>
+        <item name="android:statusBarColor">#0C0C0E</item>
+        <item name="android:alertDialogTheme">@style/OpenWaveDialog</item>
+    </style>
+    <style name="OpenWaveDialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorBackground">#141820</item>
+        <item name="android:textColorPrimary">#F6F8FA</item>
+        <item name="android:textColorSecondary">#A0A9B4</item>
+        <item name="android:colorAccent">#F5F5F7</item>
+        <item name="android:windowSplashScreenBackground">#1E2830</item>
+        <item name="android:windowBackground">@drawable/dialog_bg</item>
+    </style>
+</resources>
